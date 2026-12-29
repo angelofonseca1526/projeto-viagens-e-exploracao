@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Projeto Viagens e Exploracao",
+    "slug": "projeto-viagens-e-exploracao",
+    "scheme": "projetoviagenseexploracao",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

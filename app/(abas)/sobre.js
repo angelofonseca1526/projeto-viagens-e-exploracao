@@ -1,0 +1,6 @@
+import { Pressable, Text, View } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
+import { Tela } from '@/components/ui';
+import { equipe, frase, nomeDoApp } from '@/data/equipe';
+import { espaco, fonte, raio, useTema } from '@/theme';
+export default function Sobre(){const {cores,escuro,alternarTema}=useTema();return <Tela rolar><Text style={{color:cores.texto,fontSize:fonte.titulo,fontWeight:'bold'}}>{nomeDoApp}</Text><Text style={{color:cores.textoSuave}}>{frase}</Text><View style={{backgroundColor:cores.superficie,padding:espaco.md,borderRadius:raio.md,gap:espaco.sm}}><Text style={{color:cores.texto,fontWeight:'bold'}}>Equipe</Text>{equipe.map(p=><Text key={p.github} style={{color:cores.texto}}>{p.nome} · github.com/{p.github}</Text>)}</View><Pressable accessibilityRole="button" onPress={alternarTema} style={{backgroundColor:cores.primaria,padding:espaco.md,borderRadius:raio.md,flexDirection:'row',gap:espaco.sm,justifyContent:'center',alignItems:'center'}}><Ionicons name={escuro?'sunny-outline':'moon-outline'} size={20} color={cores.sobreCor}/><Text style={{color:cores.sobreCor,fontWeight:'bold'}}>{escuro?'Usar tema claro':'Usar tema escuro'}</Text></Pressable></Tela>}
